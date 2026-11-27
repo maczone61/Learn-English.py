@@ -1,9 +1,23 @@
 import streamlit as st
+import streamlit as st
+
+st.set_page_config(
+    page_title="LingoBridge - Learn English",
+    page_icon="🗣️",
+    layout="centered",
+)
 
 st.set_page_config(
     page_title="LingoBridge - Learn English",
     page_icon="🌍",
     layout="centered"
+)
+import streamlit as st
+
+st.set_page_config(
+    page_title="LingoBridge - Learn English",
+    page_icon="🗣️",
+    layout="centered",
 )
 
 st.title("🌍 LingoBridge: AI-Powered Voice Tutor")
